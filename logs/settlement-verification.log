@@ -1,0 +1,11 @@
+checked_at 2026-12-12T14:06:47.167Z
+Base mainnet RPC eth_getTransactionReceipt 0x916825f57c77736094ed91ed1c087d81dcd213377642c39eeb512bea55e3ddb1
+status: 0x1 (0x1 = success)
+blockNumber: 69469461
+tx sender (facilitator): 0x2a89407a98a0732b7fd578c4e156b7166540eb5a
+to (USDC contract): 0x833589fcd6edb6e08f4c7c32d4f71b54bda02913
+gasUsed: 86582 (paid by facilitator, payer is gasless)
+AuthorizationUsed: authorizer 0x76724b84cd979dc980168d4ac38538377b59eebd nonce 0xcfdd337f59dd964e6df449ff6212f301c110052dfbc48f6f1a5c7746769f1bc4
+Transfer: from 0x76724b84cd979dc980168d4ac38538377b59eebd to 0x127462e296fac1a7f5cf33ba57bb2f0fff5cd0b6 value 1000 atomic USDC = $0.001
+block timestamp: 1797084267 2026-12-12T14:04:27.000Z
+payer USDC balanceOf now: 5000000 atomic (was 5001000 before the paid call)
