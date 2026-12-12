@@ -1,0 +1,4 @@
+checked_at 2026-12-12T14:06:47.880Z
+Anchor paid response (2026-12-12T14:04:27Z): BTC $47,908, 24h +2.9377%, market cap $964.216B, source coingecko
+CoinGecko HTTP 200 {"bitcoin":{"usd":47918,"usd_market_cap":964285102005.4688,"usd_24h_change":3.2611476913907826,"last_updated_at":1797084405}}
+Coinbase HTTP 200 {"data":{"amount":"47965.145","base":"BTC","currency":"USD"}}
