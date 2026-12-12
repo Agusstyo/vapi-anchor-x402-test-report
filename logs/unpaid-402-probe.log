@@ -1,0 +1,12 @@
+checked_at 2026-12-12T14:06:46.007Z
+POST https://api.anchor-x402.com/v1/price/token  body {"symbol":"BTC"}  (no payment header)
+HTTP 402 in 1043ms
+apigw-requestid: IRo2whvboAMEPcg=
+payment-required header present: true (5652 base64 chars)
+x402Version: 2 | error: Payment required
+resource: https://api.anchor-x402.com/v1/price/token | USD token price (POST wrapper, body: {symbol} or {chain, contract}) — $0.001 USDC
+accepts: exact eip155:8453 asset 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913 amount 1000 payTo 0x127462e296fAc1A7F5cF33bA57bB2f0FFf5cD0B6 maxTimeoutSeconds 300 extra.name USD Coin extra.version 2
+accepts: exact solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp asset EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v amount 1000 payTo 6apuZvJQ51Led9iEjnHw6f5jfnXL4qjt8S1h58PeXzuR maxTimeoutSeconds 300 extra.name undefined extra.version undefined
+accepts: exact eip155:5042 asset 0x3600000000000000000000000000000000000000 amount 1000 payTo 0x127462e296fAc1A7F5cF33bA57bB2f0FFf5cD0B6 maxTimeoutSeconds 300 extra.name USDC extra.version 2
+accepts: exact eip155:137 asset 0x431D5dfF03120AFA4bDf332c61A6e1766eF37BDB amount 100000000000000000 payTo 0x127462e296fAc1A7F5cF33bA57bB2f0FFf5cD0B6 maxTimeoutSeconds 300 extra.name JPY Coin extra.version 1
+extensions: bazaar, builder-code
