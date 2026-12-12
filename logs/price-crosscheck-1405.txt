@@ -1,0 +1,17 @@
+checked_at 2026-12-12T14:05:12.841Z (45 seconds after Anchor's fetched_at 2026-12-12T14:04:27Z)
+Anchor paid response: BTC $47,908, 24h +2.9377%, market cap $964,216,089,253.8, source coingecko
+
+CoinGecko GET /api/v3/simple/price?ids=bitcoin&vs_currencies=usd&include_24hr_change=true&include_market_cap=true&include_last_updated_at=true
+HTTP 200 in 1485ms
+{"bitcoin":{"usd":47893,"usd_market_cap":964206050174.3927,"usd_24h_change":2.962871662508083,"last_updated_at":1797084275}}
+
+Coinbase GET /v2/prices/BTC-USD/spot
+HTTP 200 in 963ms
+{"data":{"amount":"47912.045","base":"BTC","currency":"USD"}}
+
+Binance GET /api/v3/ticker/24hr?symbol=BTCUSDT
+HTTP 451 in 992ms (geo-restricted from tester location; not used)
+
+Comparison vs Anchor $47,908:
+- CoinGecko $47,893 -> Anchor +$15 (+0.031%); 24h change +2.938% vs +2.963%; market cap $964.216B vs $964.206B
+- Coinbase spot $47,912.05 -> Anchor -$4.05 (-0.008%)
